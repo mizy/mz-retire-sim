@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "generatedAt": "2026-12-09T06:42:34.890Z",
+  "steps": [
+    {
+      "name": "desktop load",
+      "status": "passed",
+      "detail": "success=71.3%, screenshot=1440px wide"
+    },
+    {
+      "name": "input change updates results",
+      "status": "passed",
+      "detail": "71.3% → 15.5%"
+    },
+    {
+      "name": "engine warnings surfaced",
+      "status": "passed",
+      "detail": "1 条提示"
+    },
+    {
+      "name": "event age follows current age",
+      "status": "passed",
+      "detail": "55 → 59, success=3.3%"
+    },
+    {
+      "name": "preset switch",
+      "status": "passed",
+      "detail": "optimistic success=99.2%, income=45000"
+    },
+    {
+      "name": "export PNG card",
+      "status": "passed",
+      "detail": "1200×820"
+    },
+    {
+      "name": "export JSON",
+      "status": "passed",
+      "detail": "schema=retire-sim.export.v1, seed=20261208"
+    },
+    {
+      "name": "compare view",
+      "status": "passed",
+      "detail": "3 columns, screenshot=1400×1089"
+    },
+    {
+      "name": "service worker precache",
+      "status": "passed",
+      "detail": "7 entries"
+    },
+    {
+      "name": "offline reload",
+      "status": "passed",
+      "detail": "success=71.3%"
+    },
+    {
+      "name": "same-origin requests",
+      "status": "passed",
+      "detail": "1 origin(s): http://127.0.0.1:62145"
+    },
+    {
+      "name": "console clean",
+      "status": "passed",
+      "detail": "no pageerror / console error"
+    },
+    {
+      "name": "mobile viewport",
+      "status": "passed",
+      "detail": "390px, scrollWidth=390, sticky=54 岁 / 71.3% / 26.7 万 / 23.2 年"
+    }
+  ],
+  "screenshots": [
+    "outputs/screenshots/desktop-1440x1000.png",
+    "outputs/screenshots/export-card.png",
+    "outputs/screenshots/compare-view.png",
+    "outputs/screenshots/mobile-390x844.png"
+  ],
+  "metrics": {
+    "initialSuccess": "71.3%",
+    "changedSuccess": "15.5%",
+    "warningCount": "1",
+    "eventAgeAfter": "59",
+    "optimisticSuccess": "99.2%",
+    "compareColumns": "3",
+    "swCacheEntries": "7",
+    "offlineSuccess": "71.3%",
+    "requestOrigins": "http://127.0.0.1:62145",
+    "mobileSuccess": "71.3%"
+  }
+}

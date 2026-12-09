@@ -1,0 +1,48 @@
+{
+  "id": "base",
+  "label": "基准",
+  "currentAge": 35,
+  "planRetireAge": 55,
+  "endAge": 95,
+  "monthlyIncome": 30000,
+  "monthlySaving": 10000,
+  "monthlySpendNow": 20000,
+  "monthlySpendRetireBase": 13000,
+  "assets": {
+    "cash": 200000,
+    "bond": 550000,
+    "equity": 750000
+  },
+  "returns": {
+    "cash": { "mean": 0.02, "vol": 0.005 },
+    "bond": { "mean": 0.035, "vol": 0.04 },
+    "equity": { "mean": 0.065, "vol": 0.16 }
+  },
+  "inflation": 0.025,
+  "feeRate": 0.006,
+  "pension": {
+    "monthly": 4500,
+    "startAge": 60,
+    "indexation": 1
+  },
+  "events": [
+    { "age": 45, "amount": -300000, "label": "子女教育", "kind": "children" },
+    { "age": 54, "amount": -150000, "label": "换车", "kind": "house" },
+    { "age": 60, "amount": -200000, "label": "旅居启动", "kind": "travel" }
+  ],
+  "health": {
+    "healthyLifeEndMean": 78,
+    "healthyLifeEndSd": 6,
+    "lifestyleAdjustYears": 0,
+    "careProbability": 0.45,
+    "careYearsMean": 3.5,
+    "careYearsSd": 2.5,
+    "careAnnualCost": 60000,
+    "medicalInflation": 0.045
+  },
+  "mc": {
+    "paths": 10000,
+    "seed": 20261208
+  },
+  "targetSuccessRate": 0.85
+}

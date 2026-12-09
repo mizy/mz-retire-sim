@@ -1,0 +1,48 @@
+{
+  "id": "optimistic",
+  "label": "乐观",
+  "currentAge": 35,
+  "planRetireAge": 50,
+  "endAge": 95,
+  "monthlyIncome": 45000,
+  "monthlySaving": 18000,
+  "monthlySpendNow": 27000,
+  "monthlySpendRetireBase": 18000,
+  "assets": {
+    "cash": 300000,
+    "bond": 800000,
+    "equity": 1500000
+  },
+  "returns": {
+    "cash": { "mean": 0.025, "vol": 0.005 },
+    "bond": { "mean": 0.045, "vol": 0.05 },
+    "equity": { "mean": 0.085, "vol": 0.18 }
+  },
+  "inflation": 0.02,
+  "feeRate": 0.004,
+  "pension": {
+    "monthly": 6000,
+    "startAge": 60,
+    "indexation": 1
+  },
+  "events": [
+    { "age": 42, "amount": -400000, "label": "子女教育", "kind": "children" },
+    { "age": 55, "amount": -250000, "label": "换车", "kind": "house" },
+    { "age": 62, "amount": -500000, "label": "全球旅居", "kind": "travel" }
+  ],
+  "health": {
+    "healthyLifeEndMean": 78,
+    "healthyLifeEndSd": 6,
+    "lifestyleAdjustYears": 0,
+    "careProbability": 0.45,
+    "careYearsMean": 3.5,
+    "careYearsSd": 2.5,
+    "careAnnualCost": 60000,
+    "medicalInflation": 0.045
+  },
+  "mc": {
+    "paths": 10000,
+    "seed": 20261208
+  },
+  "targetSuccessRate": 0.85
+}

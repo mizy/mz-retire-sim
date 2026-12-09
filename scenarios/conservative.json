@@ -1,0 +1,48 @@
+{
+  "id": "conservative",
+  "label": "保守",
+  "currentAge": 35,
+  "planRetireAge": 60,
+  "endAge": 95,
+  "monthlyIncome": 20000,
+  "monthlySaving": 5000,
+  "monthlySpendNow": 15000,
+  "monthlySpendRetireBase": 10000,
+  "assets": {
+    "cash": 250000,
+    "bond": 400000,
+    "equity": 150000
+  },
+  "returns": {
+    "cash": { "mean": 0.015, "vol": 0.003 },
+    "bond": { "mean": 0.025, "vol": 0.035 },
+    "equity": { "mean": 0.045, "vol": 0.14 }
+  },
+  "inflation": 0.03,
+  "feeRate": 0.009,
+  "pension": {
+    "monthly": 3000,
+    "startAge": 60,
+    "indexation": 0.8
+  },
+  "events": [
+    { "age": 50, "amount": -300000, "label": "子女教育", "kind": "children" },
+    { "age": 58, "amount": -250000, "label": "父母照护", "kind": "parents" },
+    { "age": 62, "amount": -100000, "label": "退休启动金", "kind": "other" }
+  ],
+  "health": {
+    "healthyLifeEndMean": 78,
+    "healthyLifeEndSd": 6,
+    "lifestyleAdjustYears": 0,
+    "careProbability": 0.45,
+    "careYearsMean": 3.5,
+    "careYearsSd": 2.5,
+    "careAnnualCost": 60000,
+    "medicalInflation": 0.045
+  },
+  "mc": {
+    "paths": 10000,
+    "seed": 20261208
+  },
+  "targetSuccessRate": 0.85
+}

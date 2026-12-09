@@ -1,0 +1,1099 @@
+{
+  "schema": "retire-sim.export.v1",
+  "scenario": {
+    "id": "custom",
+    "label": "自定义情景"
+  },
+  "seed": 20261208,
+  "engineVersion": "0.1.0",
+  "generatedAt": "2026-12-09T06:19:18.871Z",
+  "disclaimer": "教育性模拟，不构成投资建议。不接入真实账户、不抓取实时净值、不做自动交易，也不构成任何产品推荐；所有数据只留在本机浏览器。",
+  "inputs": {
+    "id": "custom",
+    "label": "自定义情景",
+    "currentAge": 35,
+    "planRetireAge": 60,
+    "endAge": 95,
+    "monthlyIncome": 20000,
+    "monthlySaving": 5000,
+    "monthlySpendNow": 15000,
+    "monthlySpendRetireBase": 10000,
+    "assets": {
+      "cash": 250000,
+      "bond": 400000,
+      "equity": 150000
+    },
+    "returns": {
+      "cash": {
+        "mean": 0.015,
+        "vol": 0.003
+      },
+      "bond": {
+        "mean": 0.025,
+        "vol": 0.035
+      },
+      "equity": {
+        "mean": 0.045,
+        "vol": 0.14
+      }
+    },
+    "inflation": 0.03,
+    "feeRate": 0.009,
+    "pension": {
+      "monthly": 3000,
+      "startAge": 60,
+      "indexation": 0.8
+    },
+    "events": [
+      {
+        "age": 50,
+        "amount": -300000,
+        "label": "子女教育",
+        "kind": "children"
+      },
+      {
+        "age": 58,
+        "amount": -250000,
+        "label": "父母照护",
+        "kind": "parents"
+      },
+      {
+        "age": 62,
+        "amount": -100000,
+        "label": "退休启动金",
+        "kind": "other"
+      }
+    ],
+    "health": {
+      "healthyLifeEndMean": 78,
+      "healthyLifeEndSd": 6,
+      "lifestyleAdjustYears": 0,
+      "careProbability": 0.45,
+      "careYearsMean": 3.5,
+      "careYearsSd": 2.5,
+      "careAnnualCost": 60000,
+      "medicalInflation": 0.045
+    },
+    "mc": {
+      "paths": 1000,
+      "seed": 20261208
+    },
+    "targetSuccessRate": 0.85
+  },
+  "assumptions": {
+    "currency": "CNY",
+    "valueBasis": "real",
+    "paths": 1000,
+    "targetSuccessRate": 0.85,
+    "spendTier": "home",
+    "scanPaths": 1000,
+    "scanFingerprint": "38785472",
+    "pathFingerprint": "8bb6fec3",
+    "note": "收益率按名义年化费前输入；feeRate 按月计提。若输入的是已计提年化，请把 feeRate 设为 0。"
+  },
+  "result": {
+    "successRate": 0.068,
+    "successAtTarget": false,
+    "earliestRetireAge": {
+      "targetAge": 73,
+      "percentiles": {
+        "basis": "feasible-paths",
+        "p10": 61,
+        "p50": 69,
+        "p90": 74
+      },
+      "infeasible": {
+        "count": 2,
+        "share": 0.002
+      },
+      "feasibleShare": 0.998,
+      "distribution": [
+        {
+          "age": 42,
+          "count": 2,
+          "share": 0.002
+        },
+        {
+          "age": 45,
+          "count": 1,
+          "share": 0.001
+        },
+        {
+          "age": 47,
+          "count": 1,
+          "share": 0.001
+        },
+        {
+          "age": 48,
+          "count": 2,
+          "share": 0.002
+        },
+        {
+          "age": 49,
+          "count": 4,
+          "share": 0.004
+        },
+        {
+          "age": 50,
+          "count": 1,
+          "share": 0.001
+        },
+        {
+          "age": 51,
+          "count": 2,
+          "share": 0.002
+        },
+        {
+          "age": 52,
+          "count": 4,
+          "share": 0.004
+        },
+        {
+          "age": 53,
+          "count": 3,
+          "share": 0.003
+        },
+        {
+          "age": 54,
+          "count": 2,
+          "share": 0.002
+        },
+        {
+          "age": 55,
+          "count": 10,
+          "share": 0.01
+        },
+        {
+          "age": 56,
+          "count": 7,
+          "share": 0.007
+        },
+        {
+          "age": 57,
+          "count": 8,
+          "share": 0.008
+        },
+        {
+          "age": 58,
+          "count": 9,
+          "share": 0.009
+        },
+        {
+          "age": 59,
+          "count": 8,
+          "share": 0.008
+        },
+        {
+          "age": 60,
+          "count": 26,
+          "share": 0.026
+        },
+        {
+          "age": 61,
+          "count": 21,
+          "share": 0.021
+        },
+        {
+          "age": 62,
+          "count": 17,
+          "share": 0.017
+        },
+        {
+          "age": 63,
+          "count": 27,
+          "share": 0.027
+        },
+        {
+          "age": 64,
+          "count": 31,
+          "share": 0.031
+        },
+        {
+          "age": 65,
+          "count": 52,
+          "share": 0.052
+        },
+        {
+          "age": 66,
+          "count": 41,
+          "share": 0.041
+        },
+        {
+          "age": 67,
+          "count": 75,
+          "share": 0.075
+        },
+        {
+          "age": 68,
+          "count": 96,
+          "share": 0.096
+        },
+        {
+          "age": 69,
+          "count": 90,
+          "share": 0.09
+        },
+        {
+          "age": 70,
+          "count": 116,
+          "share": 0.116
+        },
+        {
+          "age": 71,
+          "count": 94,
+          "share": 0.094
+        },
+        {
+          "age": 72,
+          "count": 78,
+          "share": 0.078
+        },
+        {
+          "age": 73,
+          "count": 39,
+          "share": 0.039
+        },
+        {
+          "age": 74,
+          "count": 38,
+          "share": 0.038
+        },
+        {
+          "age": 75,
+          "count": 32,
+          "share": 0.032
+        },
+        {
+          "age": 76,
+          "count": 21,
+          "share": 0.021
+        },
+        {
+          "age": 77,
+          "count": 15,
+          "share": 0.015
+        },
+        {
+          "age": 78,
+          "count": 12,
+          "share": 0.012
+        },
+        {
+          "age": 79,
+          "count": 6,
+          "share": 0.006
+        },
+        {
+          "age": 80,
+          "count": 7,
+          "share": 0.007
+        }
+      ],
+      "successByAge": [
+        {
+          "age": 35,
+          "successCount": 0,
+          "successRate": 0
+        },
+        {
+          "age": 36,
+          "successCount": 0,
+          "successRate": 0
+        },
+        {
+          "age": 37,
+          "successCount": 0,
+          "successRate": 0
+        },
+        {
+          "age": 38,
+          "successCount": 0,
+          "successRate": 0
+        },
+        {
+          "age": 39,
+          "successCount": 0,
+          "successRate": 0
+        },
+        {
+          "age": 40,
+          "successCount": 0,
+          "successRate": 0
+        },
+        {
+          "age": 41,
+          "successCount": 0,
+          "successRate": 0
+        },
+        {
+          "age": 42,
+          "successCount": 2,
+          "successRate": 0.002
+        },
+        {
+          "age": 43,
+          "successCount": 2,
+          "successRate": 0.002
+        },
+        {
+          "age": 44,
+          "successCount": 2,
+          "successRate": 0.002
+        },
+        {
+          "age": 45,
+          "successCount": 2,
+          "successRate": 0.002
+        },
+        {
+          "age": 46,
+          "successCount": 0,
+          "successRate": 0
+        },
+        {
+          "age": 47,
+          "successCount": 1,
+          "successRate": 0.001
+        },
+        {
+          "age": 48,
+          "successCount": 3,
+          "successRate": 0.003
+        },
+        {
+          "age": 49,
+          "successCount": 8,
+          "successRate": 0.008
+        },
+        {
+          "age": 50,
+          "successCount": 8,
+          "successRate": 0.008
+        },
+        {
+          "age": 51,
+          "successCount": 9,
+          "successRate": 0.009
+        },
+        {
+          "age": 52,
+          "successCount": 12,
+          "successRate": 0.012
+        },
+        {
+          "age": 53,
+          "successCount": 11,
+          "successRate": 0.011
+        },
+        {
+          "age": 54,
+          "successCount": 12,
+          "successRate": 0.012
+        },
+        {
+          "age": 55,
+          "successCount": 22,
+          "successRate": 0.022
+        },
+        {
+          "age": 56,
+          "successCount": 25,
+          "successRate": 0.025
+        },
+        {
+          "age": 57,
+          "successCount": 32,
+          "successRate": 0.032
+        },
+        {
+          "age": 58,
+          "successCount": 38,
+          "successRate": 0.038
+        },
+        {
+          "age": 59,
+          "successCount": 43,
+          "successRate": 0.043
+        },
+        {
+          "age": 60,
+          "successCount": 68,
+          "successRate": 0.068
+        },
+        {
+          "age": 61,
+          "successCount": 82,
+          "successRate": 0.082
+        },
+        {
+          "age": 62,
+          "successCount": 95,
+          "successRate": 0.095
+        },
+        {
+          "age": 63,
+          "successCount": 113,
+          "successRate": 0.113
+        },
+        {
+          "age": 64,
+          "successCount": 133,
+          "successRate": 0.133
+        },
+        {
+          "age": 65,
+          "successCount": 193,
+          "successRate": 0.193
+        },
+        {
+          "age": 66,
+          "successCount": 237,
+          "successRate": 0.237
+        },
+        {
+          "age": 67,
+          "successCount": 315,
+          "successRate": 0.315
+        },
+        {
+          "age": 68,
+          "successCount": 420,
+          "successRate": 0.42
+        },
+        {
+          "age": 69,
+          "successCount": 513,
+          "successRate": 0.513
+        },
+        {
+          "age": 70,
+          "successCount": 639,
+          "successRate": 0.639
+        },
+        {
+          "age": 71,
+          "successCount": 740,
+          "successRate": 0.74
+        },
+        {
+          "age": 72,
+          "successCount": 816,
+          "successRate": 0.816
+        },
+        {
+          "age": 73,
+          "successCount": 856,
+          "successRate": 0.856
+        },
+        {
+          "age": 74,
+          "successCount": 902,
+          "successRate": 0.902
+        },
+        {
+          "age": 75,
+          "successCount": 930,
+          "successRate": 0.93
+        },
+        {
+          "age": 76,
+          "successCount": 954,
+          "successRate": 0.954
+        },
+        {
+          "age": 77,
+          "successCount": 972,
+          "successRate": 0.972
+        },
+        {
+          "age": 78,
+          "successCount": 985,
+          "successRate": 0.985
+        },
+        {
+          "age": 79,
+          "successCount": 990,
+          "successRate": 0.99
+        },
+        {
+          "age": 80,
+          "successCount": 997,
+          "successRate": 0.997
+        }
+      ]
+    },
+    "terminal": {
+      "p10": -1055671.62,
+      "p50": -685775.82,
+      "p90": -94498.79
+    },
+    "fanChart": [
+      {
+        "age": 35,
+        "p10": 817210.92,
+        "p50": 848847.87,
+        "p90": 883561.66
+      },
+      {
+        "age": 36,
+        "p10": 852326.78,
+        "p50": 894608.71,
+        "p90": 948706.78
+      },
+      {
+        "age": 37,
+        "p10": 888690.16,
+        "p50": 940391.76,
+        "p90": 1009207.38
+      },
+      {
+        "age": 38,
+        "p10": 927994.25,
+        "p50": 987550.3,
+        "p90": 1066645.71
+      },
+      {
+        "age": 39,
+        "p10": 962018.12,
+        "p50": 1032913.39,
+        "p90": 1129641.55
+      },
+      {
+        "age": 40,
+        "p10": 992918.97,
+        "p50": 1076248.03,
+        "p90": 1192050.15
+      },
+      {
+        "age": 41,
+        "p10": 1033695.9,
+        "p50": 1122662.08,
+        "p90": 1250847.82
+      },
+      {
+        "age": 42,
+        "p10": 1066704.4,
+        "p50": 1164598.11,
+        "p90": 1308322.43
+      },
+      {
+        "age": 43,
+        "p10": 1103769.37,
+        "p50": 1207188.1,
+        "p90": 1366546.59
+      },
+      {
+        "age": 44,
+        "p10": 1138700.47,
+        "p50": 1250987.11,
+        "p90": 1419538.88
+      },
+      {
+        "age": 45,
+        "p10": 1165907.3,
+        "p50": 1292208.53,
+        "p90": 1474858.85
+      },
+      {
+        "age": 46,
+        "p10": 1198951.13,
+        "p50": 1336905.44,
+        "p90": 1546099.08
+      },
+      {
+        "age": 47,
+        "p10": 1236252.61,
+        "p50": 1378035.47,
+        "p90": 1597620.02
+      },
+      {
+        "age": 48,
+        "p10": 1268094.71,
+        "p50": 1415433.04,
+        "p90": 1665227.38
+      },
+      {
+        "age": 49,
+        "p10": 1301383.41,
+        "p50": 1455205.72,
+        "p90": 1721001.76
+      },
+      {
+        "age": 50,
+        "p10": 1149837.5,
+        "p50": 1306233.5,
+        "p90": 1575618.82
+      },
+      {
+        "age": 51,
+        "p10": 1187551.65,
+        "p50": 1343987.36,
+        "p90": 1617232.01
+      },
+      {
+        "age": 52,
+        "p10": 1218441.09,
+        "p50": 1388397.72,
+        "p90": 1666370.33
+      },
+      {
+        "age": 53,
+        "p10": 1254780.43,
+        "p50": 1432588.56,
+        "p90": 1735300.02
+      },
+      {
+        "age": 54,
+        "p10": 1287378.81,
+        "p50": 1466797.47,
+        "p90": 1786851.96
+      },
+      {
+        "age": 55,
+        "p10": 1319382.26,
+        "p50": 1506184.78,
+        "p90": 1829319.53
+      },
+      {
+        "age": 56,
+        "p10": 1354999.01,
+        "p50": 1552541.43,
+        "p90": 1890233.3
+      },
+      {
+        "age": 57,
+        "p10": 1383189.03,
+        "p50": 1581990.24,
+        "p90": 1959695.49
+      },
+      {
+        "age": 58,
+        "p10": 1289729.89,
+        "p50": 1505182.31,
+        "p90": 1878776.83
+      },
+      {
+        "age": 59,
+        "p10": 1332255.25,
+        "p50": 1543489.86,
+        "p90": 1925687.38
+      },
+      {
+        "age": 60,
+        "p10": 1212347.68,
+        "p50": 1428157.17,
+        "p90": 1840429.21
+      },
+      {
+        "age": 61,
+        "p10": 1100284.52,
+        "p50": 1319286.56,
+        "p90": 1733682.67
+      },
+      {
+        "age": 62,
+        "p10": 965152.47,
+        "p50": 1179162.66,
+        "p90": 1611543.28
+      },
+      {
+        "age": 63,
+        "p10": 876217.88,
+        "p50": 1083790.34,
+        "p90": 1512195.38
+      },
+      {
+        "age": 64,
+        "p10": 791896.65,
+        "p50": 997760.79,
+        "p90": 1428498.78
+      },
+      {
+        "age": 65,
+        "p10": 719260.7,
+        "p50": 925082.91,
+        "p90": 1346584.49
+      },
+      {
+        "age": 66,
+        "p10": 644680.94,
+        "p50": 854917.77,
+        "p90": 1280107.42
+      },
+      {
+        "age": 67,
+        "p10": 578746.14,
+        "p50": 787600.78,
+        "p90": 1227075.7
+      },
+      {
+        "age": 68,
+        "p10": 512819.9,
+        "p50": 721319.43,
+        "p90": 1156973.26
+      },
+      {
+        "age": 69,
+        "p10": 447910.04,
+        "p50": 658207.63,
+        "p90": 1098413.66
+      },
+      {
+        "age": 70,
+        "p10": 384412.45,
+        "p50": 598093.94,
+        "p90": 1023061.74
+      },
+      {
+        "age": 71,
+        "p10": 317858.41,
+        "p50": 532815.24,
+        "p90": 971371.84
+      },
+      {
+        "age": 72,
+        "p10": 252693.67,
+        "p50": 465911.59,
+        "p90": 897938.82
+      },
+      {
+        "age": 73,
+        "p10": 179415.27,
+        "p50": 399754.81,
+        "p90": 829900.99
+      },
+      {
+        "age": 74,
+        "p10": 110630.63,
+        "p50": 334957.46,
+        "p90": 769070.17
+      },
+      {
+        "age": 75,
+        "p10": 45250.75,
+        "p50": 271493.57,
+        "p90": 723509.19
+      },
+      {
+        "age": 76,
+        "p10": -12614.79,
+        "p50": 215624.7,
+        "p90": 672153.49
+      },
+      {
+        "age": 77,
+        "p10": -80778.92,
+        "p50": 149609.31,
+        "p90": 615508.07
+      },
+      {
+        "age": 78,
+        "p10": -160738.3,
+        "p50": 90705,
+        "p90": 578534.03
+      },
+      {
+        "age": 79,
+        "p10": -231812.79,
+        "p50": 28798.3,
+        "p90": 501841.75
+      },
+      {
+        "age": 80,
+        "p10": -320893.58,
+        "p50": -26535.41,
+        "p90": 445884.75
+      },
+      {
+        "age": 81,
+        "p10": -420991.16,
+        "p50": -82752.59,
+        "p90": 407705.21
+      },
+      {
+        "age": 82,
+        "p10": -500933.54,
+        "p50": -138555.85,
+        "p90": 375202.74
+      },
+      {
+        "age": 83,
+        "p10": -579183.2,
+        "p50": -192732.98,
+        "p90": 318121.36
+      },
+      {
+        "age": 84,
+        "p10": -660536.93,
+        "p50": -244183.71,
+        "p90": 273689.03
+      },
+      {
+        "age": 85,
+        "p10": -710659.52,
+        "p50": -296020.53,
+        "p90": 211580.73
+      },
+      {
+        "age": 86,
+        "p10": -763001.55,
+        "p50": -344412.97,
+        "p90": 174908.43
+      },
+      {
+        "age": 87,
+        "p10": -806914.98,
+        "p50": -390414.56,
+        "p90": 146424.07
+      },
+      {
+        "age": 88,
+        "p10": -848483.84,
+        "p50": -437079.71,
+        "p90": 97666.22
+      },
+      {
+        "age": 89,
+        "p10": -884848.7,
+        "p50": -484227.61,
+        "p90": 51586.87
+      },
+      {
+        "age": 90,
+        "p10": -922598.93,
+        "p50": -526773.04,
+        "p90": 18058.3
+      },
+      {
+        "age": 91,
+        "p10": -958923.05,
+        "p50": -566521.08,
+        "p90": -9951.06
+      },
+      {
+        "age": 92,
+        "p10": -993645.38,
+        "p50": -607192.94,
+        "p90": -62516.61
+      },
+      {
+        "age": 93,
+        "p10": -1024643.92,
+        "p50": -647081.19,
+        "p90": -82263.73
+      },
+      {
+        "age": 94,
+        "p10": -1055671.62,
+        "p50": -685775.82,
+        "p90": -94498.79
+      }
+    ],
+    "depletion": {
+      "failedPaths": 932,
+      "failureRate": 0.932,
+      "byAge": [
+        {
+          "age": 70,
+          "count": 1,
+          "share": 0.001072961373390558
+        },
+        {
+          "age": 71,
+          "count": 9,
+          "share": 0.009656652360515022
+        },
+        {
+          "age": 72,
+          "count": 2,
+          "share": 0.002145922746781116
+        },
+        {
+          "age": 73,
+          "count": 9,
+          "share": 0.009656652360515022
+        },
+        {
+          "age": 74,
+          "count": 14,
+          "share": 0.015021459227467811
+        },
+        {
+          "age": 75,
+          "count": 35,
+          "share": 0.03755364806866953
+        },
+        {
+          "age": 76,
+          "count": 49,
+          "share": 0.05257510729613734
+        },
+        {
+          "age": 77,
+          "count": 77,
+          "share": 0.08261802575107297
+        },
+        {
+          "age": 78,
+          "count": 121,
+          "share": 0.1298283261802575
+        },
+        {
+          "age": 79,
+          "count": 131,
+          "share": 0.1405579399141631
+        },
+        {
+          "age": 80,
+          "count": 110,
+          "share": 0.11802575107296137
+        },
+        {
+          "age": 81,
+          "count": 85,
+          "share": 0.09120171673819742
+        },
+        {
+          "age": 82,
+          "count": 74,
+          "share": 0.07939914163090128
+        },
+        {
+          "age": 83,
+          "count": 45,
+          "share": 0.048283261802575105
+        },
+        {
+          "age": 84,
+          "count": 46,
+          "share": 0.04935622317596566
+        },
+        {
+          "age": 85,
+          "count": 28,
+          "share": 0.030042918454935622
+        },
+        {
+          "age": 86,
+          "count": 23,
+          "share": 0.02467811158798283
+        },
+        {
+          "age": 87,
+          "count": 17,
+          "share": 0.018240343347639486
+        },
+        {
+          "age": 88,
+          "count": 13,
+          "share": 0.013948497854077254
+        },
+        {
+          "age": 89,
+          "count": 13,
+          "share": 0.013948497854077254
+        },
+        {
+          "age": 90,
+          "count": 10,
+          "share": 0.01072961373390558
+        },
+        {
+          "age": 91,
+          "count": 7,
+          "share": 0.0075107296137339056
+        },
+        {
+          "age": 92,
+          "count": 4,
+          "share": 0.004291845493562232
+        },
+        {
+          "age": 93,
+          "count": 7,
+          "share": 0.0075107296137339056
+        },
+        {
+          "age": 94,
+          "count": 2,
+          "share": 0.002145922746781116
+        }
+      ],
+      "p10": 76,
+      "p50": 80,
+      "p90": 86
+    },
+    "health": {
+      "medicalInflation": 0.045,
+      "careProbability": 0.45,
+      "healthyLifeEnd": {
+        "p10": 70.36,
+        "p50": 78.23,
+        "p90": 85.43
+      },
+      "freeYears": {
+        "p10": 10.36,
+        "p50": 18.23,
+        "p90": 25.43
+      },
+      "careYears": {
+        "p10": 0,
+        "p50": 0,
+        "p90": 5.25
+      },
+      "careYearsIfNeeded": {
+        "p10": 0.5,
+        "p50": 3.51,
+        "p90": 6.39
+      },
+      "careShare": 0.467,
+      "meanFreeYears": 18.032366345874046,
+      "meanCareYears": 1.6850491266745307
+    },
+    "withdrawal": {
+      "strategy": "fixed-real-plus-guardrails",
+      "guardrailsEnabled": true,
+      "meanFinalSpendFactor": 0.7035,
+      "minFinalSpendFactor": 0.7,
+      "maxFinalSpendFactor": 1.3
+    },
+    "budgetTiers": [
+      {
+        "tier": "home",
+        "label": "宅家",
+        "factor": 1,
+        "monthlySpendReal": 10000,
+        "successRate": 0.068,
+        "successCount": 68,
+        "successAtTarget": false
+      },
+      {
+        "tier": "nearby",
+        "label": "周边",
+        "factor": 1.4,
+        "monthlySpendReal": 14000,
+        "successRate": 0.016,
+        "successCount": 16,
+        "successAtTarget": false
+      },
+      {
+        "tier": "travel",
+        "label": "旅居",
+        "factor": 2,
+        "monthlySpendReal": 20000,
+        "successRate": 0.003,
+        "successCount": 3,
+        "successAtTarget": false
+      }
+    ]
+  },
+  "meta": {
+    "engineVersion": "0.1.0",
+    "startAge": 35,
+    "endAge": 95,
+    "paths": 1000,
+    "seed": 20261208,
+    "deterministic": true,
+    "includesPathSummaries": false
+  }
+}

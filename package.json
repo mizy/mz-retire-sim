@@ -1,0 +1,26 @@
+{
+  "name": "mz-retire-sim",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地优先的退休人生模拟器：教育性模拟，不构成投资建议",
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e.run.mjs",
+    "retire-sim": "node scripts/simulate.mjs",
+    "simulate": "node scripts/simulate.mjs",
+    "golden": "node scripts/simulate.mjs --all --format json --out outputs/golden-results.json --no-timestamp"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "playwright-core": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

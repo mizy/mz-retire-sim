@@ -1,0 +1,76 @@
+{
+  "baseUrl": "http://127.0.0.1:4599/",
+  "metrics": {
+    "initial": {
+      "earliest": "54 岁",
+      "success": "71.3%",
+      "terminal": "26.7 万",
+      "freeYears": "23.2 年"
+    },
+    "afterInputs": {
+      "earliest": "60 岁",
+      "success": "17.9%",
+      "terminal": "-74.5 万",
+      "freeYears": "23.2 年"
+    },
+    "presetSuccess": "6.8%",
+    "mobileSuccess": "71.3%"
+  },
+  "screenshots": [
+    "outputs/screenshots/e2e-verify-desktop-1440x1000.png",
+    "outputs/screenshots/e2e-verify-after-inputs.png",
+    "outputs/screenshots/e2e-verify-compare.png",
+    "outputs/screenshots/e2e-verify-export-card.png",
+    "outputs/screenshots/e2e-verify-mobile-390x844.png"
+  ],
+  "steps": [
+    {
+      "name": "desktop load",
+      "status": "passed",
+      "detail": "success=71.3%, kpi={\"earliest\":\"54 岁\",\"success\":\"71.3%\",\"terminal\":\"26.7 万\",\"freeYears\":\"23.2 年\"}"
+    },
+    {
+      "name": "input edits update KPIs and fan chart",
+      "status": "passed",
+      "detail": "年龄 50→45 (71.3%→95.5%); 权益资产 75万→150万 (95.5%→99.0%); 退休月支出 1.3万→2万 (99.0%→68.8%); 权益年化 6.5%→4.0% (68.8%→33.5%); 通胀 2.5%→4.0% (33.5%→17.9%); kpi {\"earliest\":\"54 岁\",\"success\":\"71.3%\",\"terminal\":\"26.7 万\",\"freeYears\":\"23.2 年\"} → {\"earliest\":\"60 岁\",\"success\":\"17.9%\",\"terminal\":\"-74.5 万\",\"freeYears\":\"23.2 年\"}; median path d changed=true"
+    },
+    {
+      "name": "preset switch to conservative",
+      "status": "passed",
+      "detail": "success=6.8%, retirement spend=10000"
+    },
+    {
+      "name": "side-by-side compare",
+      "status": "passed",
+      "detail": "headers=[指标, 保守, 基准], rows=10, overlayPaths=2, differingRows=9"
+    },
+    {
+      "name": "export JSON",
+      "status": "passed",
+      "detail": "file=outputs/e2e-verify-export.json, schema=retire-sim.export.v1"
+    },
+    {
+      "name": "export PNG card",
+      "status": "passed",
+      "detail": "file=outputs/screenshots/e2e-verify-export-card.png, 1200×820"
+    },
+    {
+      "name": "mobile viewport 390x844",
+      "status": "passed",
+      "detail": "success=71.3%, docWidth=390"
+    },
+    {
+      "name": "same-origin & no backend upload",
+      "status": "passed",
+      "detail": "requests=21, origins=[http://127.0.0.1:4599], external=0, pageErrors=0"
+    }
+  ],
+  "requestSample": [
+    "/",
+    "/assets/index-ngRfY5FP.js",
+    "/assets/index-K5RiL4NY.css",
+    "/assets/simWorker-Dd5KKJ4t.js",
+    "/icons/icon-192.png"
+  ],
+  "uploadLike": 0
+}
