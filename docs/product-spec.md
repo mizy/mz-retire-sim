@@ -1,5 +1,9 @@
 # 退休人生模拟器 MVP — 产品规格与验收口径
 
+> 2026-12-09 更新：站点默认入口已升级为 **退休人生 · 像素小镇** 2D 游戏；旧滑块 + 图表 UI 保留为
+> `?view=data` 的“详细数据”入口。本文继续作为**财务引擎契约、golden 场景与旧数据页**的唯一口径；
+> 游戏层如何调用引擎、月度结算映射与难度校准见 [`docs/game-design.md`](game-design.md)。
+
 - 文档版本:v1.0(MVP 唯一口径)
 - 归属:`docs/product-spec.md`
 - 适用范围:本仓库 `/Users/mizy/projects/mz-retire-sim` 的 MVP 实现、测试、验收

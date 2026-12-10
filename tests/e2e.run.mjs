@@ -201,6 +201,8 @@ async function main() {
   const preset = JSON.parse(await readFile(scenarioPath, 'utf8'))
   const port = await freePort()
   const baseUrl = `http://127.0.0.1:${port}/`
+  // 默认入口已切到像素游戏；旧滑块 + 图表 UI 保留为 ?view=data 的“详细数据”入口。
+  const dataUrl = `${baseUrl}?view=data`
 
   // 用生产构建 + vite preview，而不是 dev server：preview 跑的是 bundle 后的
   // 真实产物，更接近交付形态，也避开 dev server 首次依赖预构建的抖动。
@@ -267,7 +269,7 @@ async function main() {
       }
     })
 
-    await page.goto(baseUrl, { waitUntil: 'domcontentloaded', timeout: READY_TIMEOUT })
+    await page.goto(dataUrl, { waitUntil: 'domcontentloaded', timeout: READY_TIMEOUT })
     const seeded = await page.evaluate((key) => JSON.parse(localStorage.getItem(key) ?? 'null'), STORAGE_KEY)
     assert.equal(seeded?.input?.currentAge, 50, 'localStorage seed did not apply')
     const initialSuccess = await waitForReady(page)
@@ -488,7 +490,7 @@ async function main() {
     const mobile = await context.newPage()
     const mobileErrors = attachErrorCapture(mobile)
     await mobile.setViewportSize({ width: 390, height: 844 })
-    await mobile.goto(baseUrl, { waitUntil: 'domcontentloaded', timeout: READY_TIMEOUT })
+    await mobile.goto(dataUrl, { waitUntil: 'domcontentloaded', timeout: READY_TIMEOUT })
     const mobileSuccess = await waitForReady(mobile)
     assert.match(mobileSuccess, /%$/)
 

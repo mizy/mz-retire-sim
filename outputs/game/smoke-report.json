@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "generatedAt": "2026-12-10T03:17:06.598Z",
+  "steps": [
+    {
+      "name": "setup start button",
+      "status": "passed",
+      "detail": "scene=town, assets=2000000"
+    },
+    {
+      "name": "real-time clock + speed control",
+      "status": "passed",
+      "detail": "day 0.08 → 1.69 @ 12x"
+    },
+    {
+      "name": "desktop load + visible map/character",
+      "status": "passed",
+      "detail": "1440×836, colors=1160"
+    },
+    {
+      "name": "keyboard movement",
+      "status": "passed",
+      "detail": "x 328.0 → 346.1"
+    },
+    {
+      "name": "time + monthly settlement",
+      "status": "passed",
+      "detail": "day=32.9, assets=1999293, pension=3540, spend=11328"
+    },
+    {
+      "name": "enter home scene",
+      "status": "passed",
+      "detail": "scene=home, near=home-exit"
+    },
+    {
+      "name": "home interaction + exit",
+      "status": "passed",
+      "detail": "health 81.9 → 84.9"
+    },
+    {
+      "name": "random event modal + choice",
+      "status": "passed",
+      "detail": "friend-invite resolved"
+    },
+    {
+      "name": "ending summary card",
+      "status": "passed",
+      "detail": "health @ 60.1 岁, peak=2000000, mood=72"
+    },
+    {
+      "name": "desktop console clean",
+      "status": "passed",
+      "detail": "no pageerror / console error"
+    },
+    {
+      "name": "mobile 390x844 layout + joystick",
+      "status": "passed",
+      "detail": "scrollWidth=390, joystick=block, x 328.0 → 346.1"
+    },
+    {
+      "name": "mobile console clean",
+      "status": "passed",
+      "detail": "no pageerror / console error"
+    }
+  ],
+  "screenshots": [
+    "outputs/game/desktop-1440x900.png",
+    "outputs/game/home-interior.png",
+    "outputs/game/event-choice.png",
+    "outputs/game/summary-card.png",
+    "outputs/game/mobile-390x844.png"
+  ],
+  "metrics": {
+    "canvas": "1440×836, 1160 sampled colors",
+    "move": "328.0 → 346.1",
+    "settlement": "day=32.9, assets=1999293, pension=3540, spend=11328",
+    "ending": "health @ 60.1 岁, peak=2000000, mood=72",
+    "mobile": "scrollWidth=390, joystick=block, x 328.0 → 346.1"
+  }
+}

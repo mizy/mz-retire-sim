@@ -1,6 +1,7 @@
-# src/ui — Web UI 与 PWA 边界
+# src/ui — “详细数据”Web UI 与 PWA 边界
 
-浏览器端展示层。公开入口是 `src/ui/index.ts`（组合根 `src/main.ts` 只从这里 import）。
+浏览器端展示层，现作为 `?view=data` 的“详细数据”入口保留；默认入口是 `src/game/` 的像素游戏。
+公开入口是 `src/ui/index.ts`（组合根 `src/legacyMain.ts` 只从这里 import）。
 只把 `src/sim/` 的公开结果投影成输入面板、结果、对比和导出卡片；不复制引擎公式，
 不写回引擎状态，不访问网络或真实账户。
 

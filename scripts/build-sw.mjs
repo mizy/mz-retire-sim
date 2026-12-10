@@ -20,10 +20,10 @@ const staticFiles = [
 ]
 
 const assetsDir = join(dist, 'assets')
-const assetFiles = (await readdir(assetsDir))
-  .filter((name) => /\.(?:js|css|png|svg|woff2?)$/i.test(name))
+const assetFiles = (await readdir(assetsDir, { recursive: true }))
+  .filter((name) => /\.(?:js|css|png|svg|woff2?|txt)$/i.test(name))
   .sort()
-  .map((name) => `assets/${name}`)
+  .map((name) => `assets/${name.replaceAll('\\\\', '/')}`)
 
 const precache = [...new Set([...staticFiles, ...assetFiles])]
 for (const file of precache) {

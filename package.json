@@ -12,6 +12,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "node tests/e2e.run.mjs",
+    "game:smoke": "node tests/game-smoke.mjs",
     "retire-sim": "node scripts/simulate.mjs",
     "simulate": "node scripts/simulate.mjs",
     "golden": "node scripts/simulate.mjs --all --format json --out outputs/golden-results.json --no-timestamp"

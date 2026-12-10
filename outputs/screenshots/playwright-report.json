@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "generatedAt": "2026-12-09T06:42:34.890Z",
+  "generatedAt": "2026-12-10T03:16:54.072Z",
   "steps": [
     {
       "name": "desktop load",
@@ -45,7 +45,7 @@
     {
       "name": "service worker precache",
       "status": "passed",
-      "detail": "7 entries"
+      "detail": "16 entries"
     },
     {
       "name": "offline reload",
@@ -55,7 +55,7 @@
     {
       "name": "same-origin requests",
       "status": "passed",
-      "detail": "1 origin(s): http://127.0.0.1:62145"
+      "detail": "1 origin(s): http://127.0.0.1:50146"
     },
     {
       "name": "console clean",
@@ -81,9 +81,9 @@
     "eventAgeAfter": "59",
     "optimisticSuccess": "99.2%",
     "compareColumns": "3",
-    "swCacheEntries": "7",
+    "swCacheEntries": "16",
     "offlineSuccess": "71.3%",
-    "requestOrigins": "http://127.0.0.1:62145",
+    "requestOrigins": "http://127.0.0.1:50146",
     "mobileSuccess": "71.3%"
   }
 }
